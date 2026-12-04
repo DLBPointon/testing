@@ -18,7 +18,11 @@
 		"ghcr.io/wxw-matt/devcontainer-features/command_runner:latest": {
 			"command1": "conda create -n rapid -c bioconda -c conda-forge perl-bioperl seqtk python=3.13 pyfastaq -y",
 			"command2": "/opt/conda/envs/rapid/bin/pip3 install click ruff 'git+https://github.com/sanger-tol/agp-tpf-utils'"
-		}
+		},
+		"ghcr.io/devcontainers/features/java:1": {
+			"version": "21"
+		},
+		"ghcr.io/robsyme/features/nextflow:1": {}
 	},
 
 	// Use 'forwardPorts' to make a list of ports inside the container available locally.
